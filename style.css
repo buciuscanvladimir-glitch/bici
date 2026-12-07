@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0f0f11;
+    color: #e4e4e7;
+    line-height: 1.6;
+}
+
+.accent {
+    color: #ff6b00;
+}
+
+/* Header & Navigație */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #16161a;
+    border-bottom: 2px solid #27272a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #ff6b00;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #d4d4d8;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ff6b00;
+}
+
+/* Secțiunea Hero */
+.hero {
+    height: 75vh;
+    background: linear-gradient(rgba(15, 15, 17, 0.82), rgba(15, 15, 17, 0.92)),
+                url('https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.hero-content p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 1.15rem;
+    color: #a1a1aa;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #ff6b00;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #e05e00;
+    transform: translateY(-2px);
+}
+
+/* Secțiunea Modele */
+.container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 70px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 45px;
+    color: #ffffff;
+}
+
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.car-card {
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 10px;
+    padding: 25px;
+    position: relative;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-6px);
+    border-color: #ff6b00;
+}
+
+.car-badge {
+    display: inline-block;
+    background-color: #ff6b00;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.car-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.specs {
+    font-size: 0.9rem;
+    color: #ff8533;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.desc {
+    font-size: 0.95rem;
+    color: #a1a1aa;
+}
+
+/* Secțiunea Istorie */
+.history-section {
+    background-color: #141417;
+    border-top: 1px solid #27272a;
+    border-bottom: 1px solid #27272a;
+    text-align: center;
+}
+
+.history-text {
+    max-width: 750px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: #d4d4d8;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #0c0c0e;
+    color: #71717a;
+    font-size: 0.9rem;
+}
+
+/* Responsive pentru mobil */
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+}
